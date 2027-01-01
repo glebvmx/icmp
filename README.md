@@ -9,7 +9,7 @@
 
 Design only. No properties of this library have been proved yet. Full compiler correctness remains open.
 
-[Русский](README.ru.md) · [Roadmap](ROADMAP.md) · [Handoff](HANDOFF.md)
+[Roadmap](ROADMAP.md) · [Handoff](HANDOFF.md)
 
 One Qedran library for ICMPv4 and ICMPv6. Its first consumer will be a two-port static router. The library will decide whether a reply is allowed and return the encoded message to the caller.
 
