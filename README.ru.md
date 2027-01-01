@@ -1,7 +1,16 @@
-# rattler-icmp
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/qedran-dark.svg">
+  <img src="assets/qedran-light.svg" width="360" alt="QEDRAN — Quod Erat Demonstrandum.">
+</picture>
+
+# Сообщения ICMPv4 и ICMPv6
+
+[Qedran](https://github.com/glebvmx/rattler) · **Designed for AI. Verified by mathematics.**
+
+План проекта. Доказательств для этой библиотеки пока нет. Полная корректность компилятора остаётся открытым вопросом.
 
 [English](README.md) · [Дорожная карта](ROADMAP.md) · [Передача работы](HANDOFF.md)
 
-Одна библиотека ICMPv4 и ICMPv6 для [Rattler NOS](https://github.com/glebvmx/rattler-nos). Обработает Echo, сообщения об ошибках и ограничения на отправку ответов. Модуль NDP будет использовать проверку ICMPv6 из этой библиотеки.
+Одна библиотека ICMPv4 и ICMPv6 для [Qedran NOS](https://github.com/glebvmx/rattler-nos). Обработает Echo, сообщения об ошибках и ограничения на отправку ответов. Модуль NDP будет использовать проверку ICMPv6 из этой библиотеки.
 
-Сейчас опубликован план. Реализации, доказательств и релиза пока нет. Первая цель — библиотека Rattler с проверкой свойств в AnTT, независимым эталоном на Go и тестами на изолированном стенде.
+Сейчас опубликован план. Реализации, доказательств и релиза пока нет. Первая цель — библиотека Qedran с проверкой свойств в AnTT, независимым эталоном на Go и тестами на изолированном стенде.
