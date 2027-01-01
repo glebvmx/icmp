@@ -15,4 +15,4 @@ One Qedran library for ICMPv4 and ICMPv6. Its first consumer will be a two-port 
 
 **Planning stage.** This repository contains design and acceptance criteria. No executable, verified library or release is available yet.
 
-Use [rattler-ip](https://github.com/glebvmx/rattler-ip) for address types and checksum arithmetic. [rattler-ndp](https://github.com/glebvmx/rattler-ndp) will consume ICMPv6 framing. [Qedran NOS](https://github.com/glebvmx/rattler-nos) 0.2.0 will own packet transmission.
+Use [IP Prefix](https://github.com/glebvmx/rattler-ip) for address types and checksum arithmetic. [NDP](https://github.com/glebvmx/rattler-ndp) will consume ICMPv6 framing. [Qedran NOS](https://github.com/glebvmx/rattler-nos) 0.2.0 will own packet transmission.

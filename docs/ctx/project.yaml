@@ -1,7 +1,7 @@
 schema_version: 1
-namespace: rattler-icmp
+namespace: icmp
 source:
-  project: glebvmx/rattler-icmp
+  project: glebvmx/icmp
   path: docs/ctx/project.yaml
 milestones:
   - id: CTX
@@ -10,12 +10,12 @@ milestones:
     goal: Keep the CTX board linked to this repository and its versioned plan.
 tasks:
   - id: CTX-01
-    title: Verify the rattler-icmp board
+    title: Verify the ICMP board
     description: Check the repository identity, imported plan and independent review.
     acceptance:
-      - The board points to glebvmx/rattler-icmp (GitHub ID 1519869827) and the merged revision of this plan.
+      - The board points to glebvmx/icmp (GitHub ID 1519869827) and the merged revision of this plan.
       - Both profiles report the same board and the review decision matches the submitted commit.
     priority: 1
     milestone: CTX
     depends_on: []
-    repositories: [glebvmx/rattler-icmp]
+    repositories: [glebvmx/icmp]
